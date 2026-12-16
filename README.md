@@ -63,13 +63,12 @@ AI-Natural-Language-to-SQL-Assistant/
     ├── README.md
     ├── project-presentation.pptx
     └── system-architecture.png
-
 📑 Design Review Documents
 
 The following documents describe the proposed project design:
 
-- "Project Presentation" (design-review/project-presentation.pptx)
-- "System Architecture" (design-review/system-architecture.png)
+- [Project Presentation](design-review/project-presentation.pptx)
+- [System Architecture](design-review/system-architecture.png)
 
 🚧 Project Status
 
